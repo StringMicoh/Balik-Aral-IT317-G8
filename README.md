@@ -4,6 +4,8 @@
 
 A campus-based system that helps students and staff report, search, and claim lost and found items.
 
+## Group 1 ##
+
 ## Team Members
 
 - John Micoh L. Padin – Scrum Master
